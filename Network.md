@@ -1,4 +1,4 @@
-# Zero Nodes 
+# Zero Official Nodes 
 
 addnode=86.31.59.86:23801  
 
