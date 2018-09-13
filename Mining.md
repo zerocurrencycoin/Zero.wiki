@@ -20,16 +20,6 @@ https://zergpool.com/ |Supports Ƶero Project| 0.5% Fee
 ----------------------------------
 
 
-https://zero-solo.mining4.co.uk  |Supports Ƶero Project| 0.75% Fee
-
-----------------------------------
-
-
-https://zero.mining4.co.uk/ |Supports Ƶero Project| 0.75% Fee
-
-----------------------------------
-
-
 https://zero.forgetop.com/dashboard |Supports Ƶero Project| 1% Fee 
 
 ----------------------------------
