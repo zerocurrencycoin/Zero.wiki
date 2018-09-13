@@ -1,1 +1,1 @@
-Welcome to the Zero wiki!
+Welcome to the Zero wiki! https://zerocurrency.io/
