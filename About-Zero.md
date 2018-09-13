@@ -1,6 +1,8 @@
 Welcome to the Zero wiki!
 
-What is ZERO?
+# What is ZERO?
+
+
 ZERO is a revolutionary cryptocurrency and transaction platform based on Zcash.
 
 ZERO combines Bitcoin’s security with Zcash’s anonymity and privacy.
