@@ -26,3 +26,34 @@ Development Fund Details 0.81 ZER / Block (~7.5%)
 Development Fund Total - 0.81 ZER / Block
 
 Total ZER per day = 583.2
+
+
+**CURRENCY NAME**
+Zero / Zero Currency
+
+**UNICODE**
+U+01B5
+
+**CIRCULATING SUPPLY**
+4,090,385
+
+**CURRENCY UNIT**
+ZER / Ƶ
+
+**MAX SUPPLY**
+17,000,000
+
+**GENESIS BLOCK**
+19th Feb 2017 11:26:40 - 068cbb5db6bc11be5b93479ea4df41fa7e012e92ca8603c315f9b1a2202205c6
+
+**PROTOCOL**
+ZEROcash
+
+**ALGORITHM**
+Equihash 192/7
+
+**BLOCK TIME**
+120 Seconds
+
+**BLOCK REWARD**
+10.8
