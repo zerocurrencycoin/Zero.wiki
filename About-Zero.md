@@ -28,6 +28,9 @@ Development Fund Total - 0.81 ZER / Block
 Total ZER per day = 583.2
 
 
+# BASIC INFO
+
+
 **CURRENCY NAME**
 Zero / Zero Currency
 
