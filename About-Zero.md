@@ -60,3 +60,14 @@ Equihash 192/7
 
 **BLOCK REWARD** -
 10.8
+
+
+# EQUIHASH 192/7
+
+Higher Time Complexity (x16)
+
+Higher Memory Requirements (x16)
+
+Faster Block Verifications (x4)
+
+Smaller Solutions (400 bytes instead of 1344 bytes)
