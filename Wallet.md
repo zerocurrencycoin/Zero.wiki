@@ -5,31 +5,31 @@ Below contains information for additional configuration of the zcash.conf file.
 ## Network-Related Settings
 
 	
-* testnet	
+###  testnet	
 * Run on the test network instead of the real zcash network.
 * testnet=0
 
 ---------------------
 
-* regtest	
+### regtest	
 * Run a regression test network
 * regtest=0
 
 ---------------------
 
-* proxy	
+### proxy	
 * Connect via a SOCKS5 proxy
 * proxy=127.0.0.1:9050
 
 ---------------------
 
-* bind	
+### bind	
 * Bind to given address and always listen on it. Use [host]:port notation for IPv6
 * bind=<addr>
 
 ---------------------
 
-* whitebind	
+### whitebind	
 * Bind to given address and whitelist peers connecting to it. Use [host]:port notation for IPv6
 * whitebind=<addr>
 
