@@ -30,8 +30,7 @@ Below contains information for additional configuration of the zcash.conf file.
 ---------------------
 
 * whitebind	
-* Bind to given address and whitelist peers connecting to it. Use [host]:port
-* notation for IPv6
+* Bind to given address and whitelist peers connecting to it. Use [host]:port notation for IPv6
 * whitebind=<addr>
 
 ---------------------
