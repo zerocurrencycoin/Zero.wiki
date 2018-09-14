@@ -1,11 +1,11 @@
 # MINING POOLS
 
-https://zero.easymine.rocks/ |Supports Ƶero Project| 0% Fee – **COMMUNITY POOL**
+https://zero.easymine.rocks/ |Supports Ƶero Project| 0% Fee 
 
 ----------------------------------
 
 
-https://mining.prophetalgorithms.com/ |Supports Ƶero Project| 0% Fee – **COMMUNITY POOL**
+https://mining.prophetalgorithms.com/ |Supports Ƶero Project| 0% Fee
 
 ----------------------------------
 
