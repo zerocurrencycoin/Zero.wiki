@@ -4,7 +4,6 @@ Below contains information for additional configuration of the zcash.conf file.
 
 ## Network-Related Settings
 
-### Parameter
 	
 * testnet	
 * Run on the test network instead of the real zcash network.
