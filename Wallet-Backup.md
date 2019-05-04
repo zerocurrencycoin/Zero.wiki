@@ -1,4 +1,5 @@
-Overview
+# Overview
+
 Backing up your Zero private keys is the best way to be proactive about preventing loss of access to your ZER.
 
 Problems resulting from bugs in the code, user error, device failure, etc. may lead to losing access to your wallet (and as a result, the private keys of addresses which are required to spend from them).
@@ -9,7 +10,8 @@ Sapling shielded addresses (zs...) are natively generated from an HDseed. Export
 
 -----------------------------------------------------------
 
-Backing up your wallet and/or private keys
+# Backing up your wallet and/or private keys
+
 These instructions are specific for the officially supported Zero Linux client. For backing up with third-party wallets, please consult with user guides or support channels provided for those services.
 
 There are multiple ways to make sure you have at least one other copy of the private keys needed to spend your ZER and view your shielded ZER.
@@ -20,12 +22,12 @@ exportdir=path/to/chosen/export/directory
 
 You may choose any directory within the home directory as the location for export & backup files. If the directory doesn’t exist, it will be created.
 
-Note:
-zerod will need to be stopped and restarted for edits in the config file to take effect.
+**Note:**
+**zerod will need to be stopped and restarted for edits in the config file to take effect.**
 
 -----------------------------------------------------------
 
-Using `backupwallet`
+# Using `backupwallet`
 To create a backup of your wallet, use:
 
 `zero-cli backupwallet <nameofbackup>`
@@ -34,11 +36,11 @@ The backup will be an exact copy of the current state of your wallet.dat file st
 
 If your original wallet.dat file becomes inaccessible for whatever reason, you can use your backup by copying it into your data directory and renaming the copy to wallet.dat.
 
-If you generate new addresses in your wallet after using backupwallet, they will not be reflected in the backup file. Due to the deterministic property of HD wallets, if you generate new Sapling shielded addresses in your wallet after using backupwallet, then restoring that wallet file and calling z_getnewaddress sapling will regenerate keys in the same order that they were created originally. After recreating keys with this method, it is recommended to restart the client using -rescan to force the client to check for prior transactions and properly update the balances of those addresses.
+If you generate new addresses in your wallet after using backupwallet, they will not be reflected in the backup file. Due to the deterministic property of HD wallets, if you generate new Sapling shielded addresses in your wallet after using backupwallet, then restoring that wallet file and calling `z_getnewaddress` sapling will regenerate keys in the same order that they were created originally. After recreating keys with this method, it is recommended to restart the client using -rescan to force the client to check for prior transactions and properly update the balances of those addresses.
 
 -----------------------------------------------------------
 
-Using `z_exportwallet` & `z_importwallet`
+# Using `z_exportwallet` & `z_importwallet`
 If you prefer to have an export of your private keys in human readable format, you can use:
 
 `zero-cli z_exportwallet <nameofbackup>`
@@ -53,7 +55,7 @@ To import keys into a wallet which were previously exported to a file, use:
 
 -----------------------------------------------------------
 
-Using `z_exportkey`, `z_importkey`, `dumpprivkey` & `importprivkey`
+# Using `z_exportkey`, `z_importkey`, `dumpprivkey` & `importprivkey`
 If you prefer to export a single private key for a shielded address, you can use:
 
 `zero-cli z_exportkey <z-address>`
@@ -92,6 +94,6 @@ See the command’s help documentation for instructions on fine-tuning the walle
 
 -----------------------------------------------------------
 
-Using `dumpwallet`
+# Using `dumpwallet`
 
-This command inherited from Bitcoin is deprecated. It will export private keys in a similar fashion as z_exportwallet but only for transparent addresses. This file will also include a comment with an HD wallet seed and associated fingerprint as described above.
+This command inherited from Bitcoin is deprecated. It will export private keys in a similar fashion as `z_exportwallet` but only for transparent addresses. This file will also include a comment with an HD wallet seed and associated fingerprint as described above.
