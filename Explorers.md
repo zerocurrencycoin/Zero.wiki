@@ -1,6 +1,6 @@
 # Zero Block Explorers 
 
-https://zeroexplorer.prophetalgorithms.com/
+https://explorer.zeromachine.io/
 
 https://insight.zerocurrency.io/insight/
 
