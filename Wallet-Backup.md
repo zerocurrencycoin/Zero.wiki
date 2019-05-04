@@ -93,4 +93,5 @@ See the command’s help documentation for instructions on fine-tuning the walle
 -----------------------------------------------------------
 
 Using `dumpwallet`
+
 This command inherited from Bitcoin is deprecated. It will export private keys in a similar fashion as z_exportwallet but only for transparent addresses. This file will also include a comment with an HD wallet seed and associated fingerprint as described above.
