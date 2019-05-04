@@ -7,9 +7,6 @@ Zero / Zero Currency
 **UNICODE** -
 U+01B5
 
-**CIRCULATING SUPPLY** -
-4,090,385
-
 **CURRENCY -  UNIT** -
 ZER / Ƶ
 
