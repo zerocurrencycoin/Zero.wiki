@@ -25,10 +25,10 @@ zerod will need to be stopped and restarted for edits in the config file to take
 
 -----------------------------------------------------------
 
-Using backupwallet
+Using `backupwallet`
 To create a backup of your wallet, use:
 
-zero-cli backupwallet <nameofbackup>
+`zero-cli backupwallet <nameofbackup>`
 
 The backup will be an exact copy of the current state of your wallet.dat file stored in the export directory you specified in the config file. The file path will also be returned.
 
@@ -38,10 +38,10 @@ If you generate new addresses in your wallet after using backupwallet, they will
 
 -----------------------------------------------------------
 
-Using z_exportwallet & z_importwallet
+Using `z_exportwallet` & `z_importwallet`
 If you prefer to have an export of your private keys in human readable format, you can use:
 
-zero-cli z_exportwallet <nameofbackup>
+`zero-cli z_exportwallet <nameofbackup>`
 
 This will generate a file in the export directory listing all transparent and shielded private keys with their associated public addresses. The file path will be returned in the command line. As of Sapling activation, the shielded private keys in this file will be separated into legacy shielded private keys under the title Zkeys and Sapling shielded private keys.
 
@@ -49,48 +49,48 @@ As of Sapling activation, the export also includes a comment with an HD wallet s
 
 To import keys into a wallet which were previously exported to a file, use:
 
-zero-cli z_importwallet <path/to/exportdir/nameofbackup>
+`zero-cli z_importwallet <path/to/exportdir/nameofbackup>`
 
 -----------------------------------------------------------
 
-Using z_exportkey, z_importkey, dumpprivkey & importprivkey
+Using `z_exportkey`, `z_importkey`, `dumpprivkey` & `importprivkey`
 If you prefer to export a single private key for a shielded address, you can use:
 
-zero-cli z_exportkey <z-address>
+`zero-cli z_exportkey <z-address>`
 
 This will return the private key and will not create a new file.
 
 For exporting a single private key for a transparent address, you can use the command inherited from Bitcoin:
 
-zero-cli dumpprivkey <t-address>
+`zero-cli dumpprivkey <t-address>`
 
 This will return the private key and will not create a new file.
 
 To import a private key for a shielded address, use:
 
-zero-cli z_importkey <z-priv-key>
+`zero-cli z_importkey <z-priv-key>`
 
 This will add the key to your wallet and rescan the wallet for associated transactions if it is not already part of the wallet.
 
 The rescanning process can take a few minutes for a new private key. To skip it, instead use:
 
-zero-cli z_importkey <z-private-key> no
+`zero-cli z_importkey <z-private-key> no`
 
 For other instructions on fine-tuning the wallet rescan, see the command’s help documentation:
 
-zero-cli help z_importkey
+`zero-cli help z_importkey`
 
 To import a private key for a transparent address, use:
 
-zero-cli importprivkey <t-priv-key>
+`zero-cli importprivkey <t-priv-key>`
 
 This has the same functionality as z_importkey but works with transparent addresses.
 
 See the command’s help documentation for instructions on fine-tuning the wallet rescan:
 
-zero-cli help importprivkey
+`zero-cli help importprivkey`
 
 -----------------------------------------------------------
 
-Using dumpwallet
+Using `dumpwallet`
 This command inherited from Bitcoin is deprecated. It will export private keys in a similar fashion as z_exportwallet but only for transparent addresses. This file will also include a comment with an HD wallet seed and associated fingerprint as described above.
