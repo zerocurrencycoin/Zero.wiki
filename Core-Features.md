@@ -9,6 +9,7 @@ Zero’s transaction fees are 0.0001 ZER, when the networks capacity is high. Wh
 
 0% advantage for early adopters. No Pre-Mined Zero, therefore people that buy or mine today have no disadvantages.
 0% advantage for early adopters. No ICO, No pre-mined Zero, therefore people that buy or mine today have no disadvantages. Zero is not a security.
+
 ----------------------------------
 
 
