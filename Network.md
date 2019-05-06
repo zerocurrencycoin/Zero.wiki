@@ -6,14 +6,14 @@ Below contains information for additional configuration of the zero.conf file.
 ---------------------
 	
 ###  testnet	
-* Run on the test network instead of the real zcash network.
-* `testnet=0`
+* Run on the test network instead of the real Zero network.
+* `testnet=1`
 
 ---------------------
 
 ### regtest	
 * Run a regression test network
-* `regtest=0`
+* `regtest=1`
 
 ---------------------
 
