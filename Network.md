@@ -13,7 +13,7 @@ Below contains information for additional configuration of the zero.conf file.
 
 ### regtest	
 * Run a regression test network
-* `regtest=1`
+* `regtest=0`
 
 ---------------------
 
