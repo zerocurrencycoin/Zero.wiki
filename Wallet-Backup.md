@@ -52,7 +52,7 @@ If you generate new addresses after using `backupwallet`, they will not be refle
 
 # Export private keys as text
 
-To export and later import private keys in a human readable format, use `z_exportwallet` & `z_importwallet` commands:
+To export and later import private keys in a human-readable format, use `z_exportwallet` & `z_importwallet` commands:
 
 `zero-cli z_exportwallet <backupname>`
 
@@ -90,4 +90,4 @@ This will add the private key and its shielded address to the wallet, and if it 
 
 # `dumpwallet` command - deprecated
 
-Inherited from Bitcoin, `dumpwallet` command will export private keys similarly to backupwallet`, but only for transparent addresses, so it may be deprecated in the future. The export file will include the HD wallet seed and associated fingerprint.
+Inherited from Bitcoin, `dumpwallet` command will export private keys similarly to `backupwallet`, but only for transparent addresses, so it may be deprecated in the future. The export file will include the HD wallet seed and associated fingerprint.
