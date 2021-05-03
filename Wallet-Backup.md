@@ -2,7 +2,7 @@
 
 Backing up your Zero wallet and/or private keys is an important part of managing your valuable digital asset and the best way to prevent loss of access to your Zero coins. Computer or storage device failures, operator errors or bugs in the code may result in loss or corruption of your wallet (and the private keys required to spend Zero from your addresses). We highly recommend backups on a regular basis, and specifically after a new transparent or shielded address is generated.
 
-These instructions are specific to the official Zero Wallet. For backing up third-party wallets, please consult their user guides and support channels.
+**These instructions are specific to the official Zero Wallet. For backing up third-party wallets, please consult their user guides and support channels.**
 
 **All Zero Mobile wallets provide your secret phrase & private keys in the settings menu!**
 
