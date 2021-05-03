@@ -4,7 +4,7 @@ Backing up your Zero wallet and/or private keys is an important part of managing
 
 **These instructions are specific to the official Zero Wallet. For backing up third-party wallets, please consult their user guides and support channels.**
 
-**All Zero Mobile wallets provide your secret phrase & private keys in the settings menu! Make sure to backup both**
+**All Zero Mobile wallets provide your secret phrase & private keys in the settings menu! Make sure to backup both.**
 
 -----------------------------------------------------------
 
